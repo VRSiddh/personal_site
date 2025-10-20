@@ -1,0 +1,77 @@
+<!-- about.html -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Siddh Rathod</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    @layer utilities {
+      @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+      .animate-fade-in { animation: fadeIn 0.8s ease-out forwards; }
+      .animate-delay-200 { animation-delay: 200ms; }
+      .animate-delay-400 { animation-delay: 400ms; }
+      .hover-glow:hover { box-shadow: 0 0 15px rgba(59, 130, 246, 0.5); }
+      body { font-family: 'Inter', sans-serif; }
+    }
+  </style>
+</head>
+<body class="bg-black text-gray-100">
+  <!-- Video Background -->
+  <div class="fixed inset-0 w-full h-full overflow-hidden -z-10">
+    <video autoplay loop muted playsinline class="absolute min-w-full min-h-full object-cover">
+      <source src="arc_video.mp4" type="video/mp4">
+    </video>
+    <div class="absolute inset-0 bg-black/70"></div>
+  </div>
+
+  <nav style="-webkit-backdrop-filter: blur(8px); backdrop-filter: blur(0px);" class="fixed top-0 left-0 right-0 z-50 bg-black/10 dark:bg-white/0 backdrop-blur-md border-b-[1px] border-white">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <a href="index.html" class="font-bold text-xl text-blue-400 dark:text-blue-300">Siddh</a>
+      <div class="flex items-center space-x-4">
+        <a href="index.html" class="text-blue-400 dark:text-blue-300 hover:text-blue-300 dark:hover:text-blue-200">Home</a>
+        <a href="about.html" class="text-blue-400 dark:text-blue-300 hover:text-blue-300 dark:hover:text-blue-200">About</a>
+        <a href="projects.html" class="text-blue-400 dark:text-blue-300 hover:text-blue-300 dark:hover:text-blue-200">Projects</a>
+        <a href="blogs.html" class="text-blue-400 dark:text-blue-300 hover:text-blue-300 dark:hover:text-blue-200">Blogs</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="min-h-screen pt-20">
+    <section class="container mx-auto px-4 py-16 max-w-4xl">
+      <div class="space-y-8">
+        <div class="animate-fade-in">
+          <h1 class="text-5xl font-bold mb-6 bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">About Me</h1>
+          <div class="h-1 w-20 bg-blue-500 rounded-full mb-8"></div>
+        </div>
+        
+        <div class="animate-fade-in animate-delay-200">
+          <p class="text-xl text-gray-300 leading-relaxed mb-6">
+            I'm currently pursuing my BTech in Mechanical Engineering at IIT Madras. I love designing, tinkering, and building projects that merge mechanics with technology.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 mt-12">
+          <div class="animate-fade-in animate-delay-400 bg-gray-900/50 p-6 rounded-xl hover-glow transition-all duration-300">
+            <h3 class="text-xl font-semibold text-blue-400 mb-4">Education</h3>
+            <p class="text-gray-300">B.Tech in Mechanical Engineering<br>IIT Madras</p>
+          </div>
+          
+          <div class="animate-fade-in animate-delay-400 bg-gray-900/50 p-6 rounded-xl hover-glow transition-all duration-300">
+            <h3 class="text-xl font-semibold text-blue-400 mb-4">Interests</h3>
+            <p class="text-gray-300">Mechanical Design<br>Robotics<br>CAD Modeling</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-black border-t border-gray-800 py-8">
+    <div class="container mx-auto px-4 text-center text-gray-400">
+      <p>© 2024 Siddh Rathod. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
